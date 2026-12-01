@@ -3,60 +3,74 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Your next step in rescue at Twin Cities Animal Rescue. An educational website prototype.">
-  <title>Your next step in rescue | Twin Cities Animal Rescue</title>
+  <meta name="description" content="Learn about adoption, foster support, and volunteer roles, then take your next step with Twin Cities Animal Rescue.">
+  <title>Adopt, foster and volunteer | Twin Cities Animal Rescue</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-  <a href="#main">Skip to main content</a>
-  <header>
-    <a href="index.html"><img src="assets/rescue-logo_c.png" width="140" alt="Twin Cities Animal Rescue home"></a>
-    <p>Twin Cities Animal Rescue</p>
-    <nav aria-label="Main navigation">
+<body class="page page--services">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/rescue-logo_c.png" width="140" height="129" alt="Twin Cities Animal Rescue home">
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
       <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="services.html" aria-current="page">Adopt, foster, volunteer</a></li>
-      <li><a href="about.html">About the rescue</a></li>
-      <li><a href="contact.html">Contact and get involved</a></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html" aria-current="page">Adopt, foster &amp; volunteer</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a class="nav-action" href="contact.html">Get involved</a></li>
       </ul>
     </nav>
+    </div>
   </header>
-  <main id="main">
-    <h1>Your next step in rescue</h1>
-    <p><strong>Sample program details:</strong> the steps and roles below require client approval.</p>
-    <section aria-labelledby="adopt">
-      <h2 id="adopt">Adoption</h2>
-      <p>Start with a conversation about the animal and the home you can offer.</p>
-      <img src="assets/rescue-pet_c.png" width="300" alt="A golden brown guinea pig resting on a soft surface">
-      <p>Provided pet photo; current availability is unverified.</p>
-      <ol>
-        <li>Ask for information about available animals and their care needs.</li>
-        <li>Discuss your household and arrange an introduction with the rescue.</li>
-        <li>Review the adoption agreement and prepare your home if approved.</li>
+  <main id="main" tabindex="-1">
+    <header class="page-intro">
+      <h1 id="page-title">Your next step in rescue</h1>
+      <p>A permanent home, a temporary welcome, or a few hours of your time can change an animal's life.</p>
+    </header>
+    <section class="program" id="adopt" aria-labelledby="adopt-title">
+      <div class="program-copy"><h2 id="adopt-title">Adopt a new companion</h2>
+      <p>We focus on a thoughtful match: the right care, the right environment, and a connection that lasts.</p>
+      <h3>How adoption works</h3>
+      <ol class="process-list">
+        <li><strong>Tell us about your home.</strong> Share your routines, other pets, and what you hope to find in a companion.</li>
+        <li><strong>Meet your match.</strong> Talk with our team about care needs and arrange an introduction.</li>
+        <li><strong>Prepare for homecoming.</strong> Complete the adoption agreement and leave with a care plan and follow-up support.</li>
       </ol>
-      <figure>
-        <img src="assets/rescue-pet-spotlight_c.png" width="300" alt="A tabby cat with green eyes looking toward the camera">
-        <figcaption>Pet spotlight: a fresh start begins with understanding each animal. Sample feature; no adoption availability is confirmed.</figcaption>
+      <p><a class="button-link" href="contact.html#interest">Ask about adoption</a></p>
+    </div><div class="program-media"><img src="assets/rescue-pet_c.png" width="300" height="300" loading="lazy" alt="A golden brown guinea pig resting on a soft surface">
+      <figure class="pet-spotlight">
+        <img src="assets/rescue-pet-spotlight_c.png" width="300" height="300" loading="lazy" alt="A tabby cat with green eyes looking toward the camera">
+        <figcaption>Pet spotlight: quiet routines, patient introductions, and a sunny resting spot can help a cat settle into a new home.</figcaption>
       </figure>
-    </section>
-    <section aria-labelledby="foster">
-      <h2 id="foster">Foster a safe beginning</h2>
-      <p>Foster caregivers offer temporary care while an animal prepares for a permanent home.</p>
-      <p>Discuss space, daily routines, other pets, and the support you need with a coordinator before committing.</p>
-    </section>
-    <section aria-labelledby="volunteer">
-      <h2 id="volunteer">Volunteer with purpose</h2>
+      </div></section>
+    <section class="program" id="foster" aria-labelledby="foster-title">
+      <div class="program-copy"><h2 id="foster-title">Foster a safe beginning</h2>
+      <p>Give an animal a place to rest and grow while we work toward a permanent home. Foster placements are matched to your household and availability.</p>
+      <h3>We support you along the way</h3>
       <ul>
-        <li>Animal care: help with feeding, enrichment, and cleaning after training.</li>
-        <li>Community outreach: welcome visitors and explain ways to help.</li>
-        <li>Transport support: coordinate safe trips when approved by the rescue.</li>
+        <li>Food, essential supplies, and approved veterinary care.</li>
+        <li>Guidance on introductions, daily routines, and enrichment.</li>
+        <li>A coordinator to help with questions and next steps.</li>
       </ul>
-      <p>Role availability, training, fees, and eligibility are not confirmed.</p>
-      <p><a href="contact.html#interest">Explore the interest form</a>.</p>
-    </section>
+      <p>You provide a safe space, daily care, and updates on how your foster pet is doing.</p>
+      <p><a class="button-link" href="contact.html#interest">Become a foster caregiver</a></p>
+    </div></section>
+    <section class="program" id="volunteer" aria-labelledby="volunteer-title">
+      <div class="program-copy"><h2 id="volunteer-title">Volunteer with purpose</h2>
+      <p>Most shifts run two to three hours. We provide orientation and role-specific training; you bring reliability and a willingness to learn.</p>
+      <dl class="role-list">
+        <dt>Animal care</dt><dd>Help with feeding, cleaning, social time, and enrichment.</dd>
+        <dt>Community outreach</dt><dd>Welcome visitors at events and introduce people to ways they can help.</dd>
+        <dt>Transport</dt><dd>Help animals reach veterinary appointments and foster homes safely.</dd>
+      </dl>
+      <p><a class="button-link" href="contact.html#interest">Find your volunteer role</a></p>
+    </div></section>
   </main>
-  <footer>
-    <p>Educational prototype. Sample facts are labeled; no live inquiries are accepted.</p>
-    <p><a href="contact.html">Explore ways to get involved</a></p>
-  </footer>
+  <footer class="site-footer">
+    <div class="footer-inner"><p><small>© 2026 Twin Cities Animal Rescue. Every pet deserves a place to belong.</small></p>
+    <address><a href="mailto:hello@twincitiesrescue.example">hello@twincitiesrescue.example</a> · <a href="tel:+16125550148">(612) 555-0148</a></address>
+  </div></footer>
 </body>
 </html>

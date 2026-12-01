@@ -1,0 +1,432 @@
+/* Twin Cities Animal Rescue — introductory CSS
+The default layout is for small screens. */
+
+/* Page basics and readable text */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #102c2a;
+  background-color: #f2f5ee;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+main, .header-inner, .footer-inner {
+  width: 90%;
+  max-width: 1152px;
+  margin: 0 auto;
+}
+
+h1, h2, h3, p, ul, ol, dl, figure {
+  margin-top: 0;
+}
+
+h1, h2, h3 {
+  line-height: 1.1;
+}
+
+h1 {
+  margin-bottom: 24px;
+  font-size: 40px;
+  letter-spacing: -1px;
+}
+
+h2 {
+  margin-bottom: 24px;
+  font-size: 30px;
+}
+
+h3 {
+  font-size: 22px;
+}
+
+p {
+  max-width: 640px;
+  margin-bottom: 24px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+a {
+  color: inherit;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+a:focus, input:focus, select:focus, textarea:focus, button:focus {
+  outline: 3px solid #102c2a;
+  outline-offset: 4px;
+}
+
+img, video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+section {
+  margin: 48px 0;
+}
+
+/* Reusable Flexbox containers stack first. */
+.header-inner, .hero, .impact-list, .pathway-list,
+.rescue-message, .program, .our-story, .contact-layout, .footer-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Header and navigation */
+.skip-link {
+  position: absolute;
+  top: 16px;
+  left: -10000px;
+  padding: 12px;
+  background-color: #ffffff;
+}
+
+.skip-link:focus {
+  left: 16px;
+}
+
+.site-header {
+  padding: 16px 0;
+  background-color: #ffffff;
+}
+
+.header-inner {
+  align-items: center;
+}
+
+.brand img {
+  width: 100px;
+}
+
+.site-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav li {
+  margin: 0;
+}
+
+.site-nav a {
+  display: block;
+  min-height: 44px;
+  padding: 10px;
+  border-bottom: 2px solid transparent;
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.site-nav a:hover, .site-nav a[aria-current="page"] {
+  border-bottom-color: #102c2a;
+}
+
+.site-nav .nav-action, .button-link, button {
+  padding: 12px 24px;
+  border: 1px solid #102c2a;
+  border-radius: 30px;
+  color: #ffffff;
+  background-color: #102c2a;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.site-nav .nav-action:hover, .button-link:hover {
+  color: #102c2a;
+  background-color: #1ed4a6;
+}
+
+.button-link {
+  display: inline-block;
+  min-height: 48px;
+  font-size: 14px;
+}
+
+/* Home page */
+.hero, .page-intro {
+  padding: 48px 0 24px;
+}
+
+.hero-copy, .message-copy, .program-copy, .story-copy, .inquiry {
+  flex: 1;
+  min-width: 0;
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.lead, .page-intro p {
+  font-size: 18px;
+}
+
+.hero-action {
+  margin: 32px 0 0;
+}
+
+.hero-media, .program-media img, .our-story img, video {
+  overflow: hidden;
+  border-radius: 24px;
+}
+
+.hero-media img {
+  width: 100%;
+}
+
+.impact {
+  padding: 32px;
+  border-radius: 24px;
+  color: #ffffff;
+  background-color: #102c2a;
+}
+
+.impact-list {
+  margin: 32px 0 0;
+}
+
+.impact-item {
+  flex: 1;
+}
+
+.impact-item dt {
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.impact-item dd {
+  margin: 0;
+}
+
+.impact-item strong {
+  display: block;
+  color: #1ed4a6;
+  font-size: 48px;
+  line-height: 1.2;
+}
+
+.pathway-list {
+  margin: 32px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pathway-list li {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  margin: 0;
+  padding: 32px;
+  border: 1px solid #102c2a;
+  border-radius: 24px;
+  background-color: #ffffff;
+}
+
+.pathway-list a {
+  margin-top: auto;
+  font-weight: bold;
+}
+
+.rescue-message video {
+  width: 100%;
+  background-color: #102c2a;
+}
+
+/* Programs and organization information */
+.program {
+  padding-top: 32px;
+  border-top: 1px solid #102c2a;
+}
+
+.program-media {
+  min-width: 0;
+}
+
+.program-media img {
+  width: 100%;
+}
+
+.pet-spotlight {
+  margin: 24px 0 0;
+}
+
+figcaption {
+  padding-top: 16px;
+  font-size: 14px;
+}
+
+.role-list dt, .values dt, .contact-details dt {
+  font-weight: bold;
+}
+
+.role-list dd, .values dd, .contact-details dd {
+  max-width: 640px;
+  margin: 4px 0 24px;
+}
+
+.values, .contact-details {
+  padding: 32px;
+  border-radius: 24px;
+  background-color: #ffffff;
+}
+
+/* Form controls use the same colors and spacing as the pages. */
+.contact-layout section {
+  margin: 24px 0;
+}
+
+fieldset {
+  min-width: 0;
+  margin: 0 0 32px;
+  padding: 0;
+  border: 0;
+}
+
+legend {
+  width: 100%;
+  margin-bottom: 24px;
+  padding: 8px 0;
+  border-bottom: 1px solid #102c2a;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+form br {
+  display: none;
+}
+
+input, select, textarea, button {
+  font: inherit;
+}
+
+input, select, textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px;
+  border: 1px solid #102c2a;
+  border-radius: 8px;
+  color: #102c2a;
+  background-color: #ffffff;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #102c2a;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Shared footer */
+.site-footer {
+  margin-top: 48px;
+  padding: 32px 0;
+  color: #ffffff;
+  background-color: #102c2a;
+}
+
+.footer-inner p {
+  margin: 0;
+}
+
+.footer-inner address {
+  font-size: 14px;
+  font-style: normal;
+  overflow-wrap: break-word;
+}
+
+.site-footer a:focus {
+  outline-color: #1ed4a6;
+}
+
+/* Larger screens: change the same Flexbox containers into rows. */
+@media (min-width: 800px) {
+  h1 {
+    font-size: 64px;
+    letter-spacing: -2px;
+  }
+
+  h2 {
+    font-size: 40px;
+  }
+
+  .header-inner, .hero, .impact-list, .pathway-list,
+  .rescue-message, .program, .our-story, .contact-layout, .footer-inner {
+    flex-direction: row;
+  }
+
+  .header-inner, .footer-inner {
+    justify-content: space-between;
+  }
+
+  .hero, .our-story, .rescue-message {
+    align-items: center;
+  }
+
+  .hero, .page-intro {
+    padding: 64px 0 32px;
+  }
+
+  .hero, .program, .our-story, .contact-layout, .rescue-message {
+    gap: 48px;
+  }
+
+  .hero-media, .rescue-message video {
+    width: 48%;
+  }
+
+  .program-media, .our-story img {
+    width: 36%;
+  }
+
+  .impact {
+    padding: 48px;
+  }
+
+  .contact-layout {
+    align-items: flex-start;
+  }
+
+  .contact-details {
+    width: 34%;
+  }
+
+  .contact-details h2 {
+    font-size: 28px;
+  }
+
+  .footer-inner {
+    align-items: center;
+  }
+}

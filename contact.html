@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Start a conversation at Twin Cities Animal Rescue. An educational website prototype.">
+  <title>Start a conversation | Twin Cities Animal Rescue</title>
+</head>
+<body>
+  <a href="#main">Skip to main content</a>
+  <header>
+    <a href="index.html"><img src="assets/rescue-logo_c.png" width="140" alt="Twin Cities Animal Rescue home"></a>
+    <p>Twin Cities Animal Rescue</p>
+    <nav aria-label="Main navigation">
+      <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Adopt, foster, volunteer</a></li>
+      <li><a href="about.html">About the rescue</a></li>
+      <li><a href="contact.html" aria-current="page">Contact and get involved</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <h1>Start a conversation</h1>
+    <section aria-labelledby="visit">
+      <h2 id="visit">Service area and office hours</h2>
+      <p><strong>Placeholder service area:</strong> Minneapolis, Saint Paul, and nearby Twin Cities communities; boundaries require confirmation.</p>
+      <p><strong>Placeholder office hours:</strong> Monday through Friday, 10 a.m. to 4 p.m. Central Time. These are sample hours; do not plan a visit from this prototype.</p>
+      <p>Office address and contact details have not been verified.</p>
+    </section>
+    <section aria-labelledby="interest">
+      <h2 id="interest">Volunteer or foster interest</h2>
+      <p id="form-note">Demonstration only. Use fictional information. This form checks entries in your browser, then closes; it sends and stores nothing and does not contact the rescue. Reload this page to reopen it.</p>
+      <dialog open aria-labelledby="demo-title" aria-describedby="form-note">
+        <h3 id="demo-title">Practice interest form</h3>
+        <form method="dialog">
+          <fieldset>
+            <legend>Your contact information</legend>
+            <p>All fields are required.</p>
+            <p><label for="name">Name</label><br>
+              <input id="name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="100"></p>
+            <p><label for="email">Email</label><br>
+              <input id="email" name="email" type="email" autocomplete="email" required maxlength="254"></p>
+          </fieldset>
+          <fieldset>
+            <legend>Your interests and experience</legend>
+            <p><label for="interest-type">Interest type</label><br>
+              <select id="interest-type" name="interest" required>
+                <option value="">Choose an interest</option>
+                <option value="volunteer">Volunteer</option>
+                <option value="foster">Foster</option>
+                <option value="adoption">Adoption information</option>
+                <option value="partner">Donation or community partnership</option>
+              </select></p>
+            <p><label for="availability">Availability and time zone</label><br>
+              <input id="availability" name="availability" type="text" required minlength="3" maxlength="200"
+                placeholder="Example: Saturday mornings, Central Time"></p>
+            <p><label for="experience">Experience with pets (none is welcome)</label><br>
+              <textarea id="experience" name="experience" rows="3" cols="30" required minlength="3" maxlength="1000"></textarea></p>
+            <p><label for="message-text">Short message</label><br>
+              <textarea id="message-text" name="message" rows="4" cols="30" required minlength="10" maxlength="1500"></textarea></p>
+          </fieldset>
+          <p><button type="submit">Check demo entries and close</button></p>
+        </form>
+      </dialog>
+    </section>
+  </main>
+  <footer>
+    <p>Educational prototype. Sample facts are labeled; no live inquiries are accepted.</p>
+    <p><a href="contact.html">Explore ways to get involved</a></p>
+  </footer>
+</body>
+</html>

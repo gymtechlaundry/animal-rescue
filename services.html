@@ -6,6 +6,7 @@
   <meta name="description" content="Learn about adoption, foster support, and volunteer roles, then take your next step with Twin Cities Animal Rescue.">
   <title>Adopt, foster and volunteer | Twin Cities Animal Rescue</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body class="page page--services">
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -29,23 +30,47 @@
       <h1 id="page-title">Your next step in rescue</h1>
       <p>A permanent home, a temporary welcome, or a few hours of your time can change an animal's life.</p>
     </header>
-    <section class="program" id="adopt" aria-labelledby="adopt-title">
-      <div class="program-copy"><h2 id="adopt-title">Adopt a new companion</h2>
-      <p>We focus on a thoughtful match: the right care, the right environment, and a connection that lasts.</p>
-      <h3>How adoption works</h3>
-      <ol class="process-list">
-        <li><strong>Tell us about your home.</strong> Share your routines, other pets, and what you hope to find in a companion.</li>
-        <li><strong>Meet your match.</strong> Talk with our team about care needs and arrange an introduction.</li>
-        <li><strong>Prepare for homecoming.</strong> Complete the adoption agreement and leave with a care plan and follow-up support.</li>
-      </ol>
-      <p><a class="button-link" href="contact.html#interest">Ask about adoption</a></p>
-    </div><div class="program-media"><img src="assets/rescue-pet_c.png" width="300" height="300" loading="lazy" alt="A golden brown guinea pig resting on a soft surface">
-      <figure class="pet-spotlight">
-        <img src="assets/rescue-pet-spotlight_c.png" width="300" height="300" loading="lazy" alt="A tabby cat with green eyes looking toward the camera">
-        <figcaption>Pet spotlight: quiet routines, patient introductions, and a sunny resting spot can help a cat settle into a new home.</figcaption>
-      </figure>
-      </div></section>
-    <section class="program" id="foster" aria-labelledby="foster-title">
+    <section class="interest-picker" id="plan" aria-labelledby="plan-title">
+      <div class="picker-intro">
+        <h2 id="plan-title">Explore our programs</h2>
+        <p>Browse all programs or focus on the way you would like to help.</p>
+      </div>
+      <div class="picker-content">
+        <noscript><p>All programs are listed below. Enable JavaScript to filter them.</p></noscript>
+        <label for="path-choice">Learn about our programs</label>
+        <select disabled id="path-choice">
+          <option value="">All programs</option>
+          <option value="adoption">Adoption</option>
+          <option value="foster">Fostering</option>
+          <option value="volunteer">Volunteering</option>
+        </select>
+      </div>
+    </section>
+    <section class="program adoption-program" id="adopt" data-program="adoption" aria-labelledby="adopt-title">
+      <div class="program-copy">
+        <p class="eyebrow">A thoughtful match</p>
+        <h2 id="adopt-title">Adopt a new companion</h2>
+        <p>Find a pet whose personality and care needs fit your home. We will help you make a connection that lasts.</p>
+        <h3>Three steps to a new beginning</h3>
+        <ol class="adoption-steps">
+          <li><strong>Tell us about your home</strong>Share your routines, other pets, and what you hope to find in a companion.</li>
+          <li><strong>Meet your match</strong>Discuss care needs with our team and arrange an introduction.</li>
+          <li><strong>Prepare for homecoming</strong>Complete the adoption agreement and leave with a care plan and follow-up support.</li>
+        </ol>
+        <p><a class="button-link" href="contact.html#interest" data-interest="adoption">Ask about adoption</a></p>
+      </div>
+      <div class="program-media">
+        <figure class="pet-spotlight">
+          <img src="assets/rescue-pet-spotlight_c.png" width="300" height="300" loading="lazy" alt="A tabby cat with green eyes looking toward the camera">
+          <figcaption><strong>A fresh start, at their pace.</strong> Quiet routines and patient introductions help a cat settle into a new home.</figcaption>
+        </figure>
+        <div class="small-pet-note">
+          <img src="assets/rescue-pet_c.png" width="80" height="80" loading="lazy" alt="A golden brown guinea pig resting on a soft surface">
+          <p>Companions come in all sizes. Tell us about the kind of pet and care needs that fit your home.</p>
+        </div>
+      </div>
+    </section>
+    <section class="program" id="foster" data-program="foster" aria-labelledby="foster-title">
       <div class="program-copy"><h2 id="foster-title">Foster a safe beginning</h2>
       <p>Give an animal a place to rest and grow while we work toward a permanent home. Foster placements are matched to your household and availability.</p>
       <h3>We support you along the way</h3>
@@ -55,9 +80,9 @@
         <li>A coordinator to help with questions and next steps.</li>
       </ul>
       <p>You provide a safe space, daily care, and updates on how your foster pet is doing.</p>
-      <p><a class="button-link" href="contact.html#interest">Become a foster caregiver</a></p>
+      <p><a class="button-link" href="contact.html#interest" data-interest="foster">Become a foster caregiver</a></p>
     </div></section>
-    <section class="program" id="volunteer" aria-labelledby="volunteer-title">
+    <section class="program" id="volunteer" data-program="volunteer" aria-labelledby="volunteer-title">
       <div class="program-copy"><h2 id="volunteer-title">Volunteer with purpose</h2>
       <p>Most shifts run two to three hours. We provide orientation and role-specific training; you bring reliability and a willingness to learn.</p>
       <dl class="role-list">
@@ -65,7 +90,7 @@
         <dt>Community outreach</dt><dd>Welcome visitors at events and introduce people to ways they can help.</dd>
         <dt>Transport</dt><dd>Help animals reach veterinary appointments and foster homes safely.</dd>
       </dl>
-      <p><a class="button-link" href="contact.html#interest">Find your volunteer role</a></p>
+      <p><a class="button-link" href="contact.html#interest" data-interest="volunteer">Find your volunteer role</a></p>
     </div></section>
   </main>
   <footer class="site-footer">

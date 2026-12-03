@@ -1,5 +1,5 @@
 # Twin Cities Animal Rescue
 
-A four-page responsive website built with HTML and CSS for Touchstone 3.
+A four-page responsive website built with HTML, CSS, and JavaScript for Touchstone 4.
 
 Open `index.html` in a browser to view the website.

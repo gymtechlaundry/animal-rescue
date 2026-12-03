@@ -6,6 +6,7 @@
   <meta name="description" content="Find your place in animal rescue. Adopt, foster, or volunteer with Twin Cities Animal Rescue in Minneapolis and Saint Paul.">
   <title>A future with a home for every pet | Twin Cities Animal Rescue</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body class="page page--index">
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -29,7 +30,7 @@
       <div class="hero-copy"><p class="eyebrow">A community. A second chance.</p>
       <h1 id="page-title">A future with a home for every pet</h1>
       <p class="lead">We bring people and pets together through adoption, foster care, and a community that shows up.</p>
-      <p class="hero-action"><a class="button-link" href="services.html#adopt">Explore adoption</a></p>
+      <p class="hero-action"><a class="button-link" href="services.html#adopt" data-interest="adoption">Explore adoption</a></p>
     </div><picture class="hero-media">
         <source media="(min-width: 800px)" srcset="assets/rescue-feature-large_c.png" width="1200" height="826">
         <img src="assets/rescue-feature-small_c.png" width="320" height="320" fetchpriority="high" alt="A wheelchair user outdoors beside a large black and white dog">
@@ -48,11 +49,11 @@
       <h2 id="help-title">Find your way to help</h2>
       <ul class="pathway-list">
         <li><h3>Adopt</h3><p>Make a lasting connection with a pet whose needs fit your life.</p>
-          <a href="services.html#adopt">How adoption works</a></li>
+          <a href="services.html#adopt" data-interest="adoption">How adoption works</a></li>
         <li><h3>Foster</h3><p>Offer a temporary home and help an animal take the next step.</p>
-          <a href="services.html#foster">Discover foster care</a></li>
+          <a href="services.html#foster" data-interest="foster">Discover foster care</a></li>
         <li><h3>Volunteer</h3><p>Put your time and skills toward hands-on care and community support.</p>
-          <a href="services.html#volunteer">Find a volunteer role</a></li>
+          <a href="services.html#volunteer" data-interest="volunteer">Find a volunteer role</a></li>
       </ul>
     </section>
     <section class="rescue-message" aria-labelledby="message-title">

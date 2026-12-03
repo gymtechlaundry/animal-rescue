@@ -6,6 +6,7 @@
   <meta name="description" content="Tell Twin Cities Animal Rescue how you would like to help through adoption, fostering, volunteering, or a community partnership.">
   <title>Get involved | Twin Cities Animal Rescue</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body class="page page--contact">
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -30,39 +31,51 @@
       <p>Tell us how you would like to help. Our team will help you find the right next step.</p>
     </header>
     <div class="contact-layout"><section class="inquiry" id="interest" aria-labelledby="interest-title">
-      <h2 id="interest-title">Get in touch</h2>
-      <p id="form-help">Fields marked required help us understand your interests and get back to you. No previous rescue experience is needed.</p>
-      <!-- Connect a real POST endpoint and enable the submit button together. Never simulate successful delivery. -->
+      <h2 id="interest-title">Your interest form</h2>
+      <p id="form-help">No previous rescue experience is needed. Complete the required fields, then review your details.</p>
+      <noscript><p>Enable JavaScript to review your inquiry details. You can also use the contact information below.</p></noscript>
+      <!-- Valid entries are reviewed locally. No inquiry is transmitted or stored. -->
       <form id="interest-form" class="interest-form" method="post" aria-describedby="form-help" data-form="interest" aria-labelledby="interest-title">
         <fieldset>
           <legend>Your contact information</legend>
           <p><label for="name">Full name (required)</label><br>
-            <input id="name" name="name" type="text" autocomplete="name" required maxlength="100"></p>
+            <input id="name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="100" aria-describedby="name-error">
+            <span id="name-error" class="field-error"></span></p>
           <p><label for="email">Email (required)</label><br>
-            <input id="email" name="email" type="email" autocomplete="email" required maxlength="254"></p>
+            <input id="email" name="email" type="email" autocomplete="email" required maxlength="254" aria-describedby="email-error">
+            <span id="email-error" class="field-error"></span></p>
         </fieldset>
         <fieldset>
           <legend>How you would like to help</legend>
           <p><label for="interest-type">I am interested in (required)</label><br>
-            <select id="interest-type" name="interest" required>
+            <select id="interest-type" name="interest" required aria-describedby="interest-type-error">
               <option value="">Choose an interest</option>
               <option value="adoption">Adoption</option>
               <option value="foster">Fostering</option>
               <option value="volunteer">Volunteering</option>
-              <option value="partner">Donation or community partnership</option>
+              <option value="partner">Donation or partnership</option>
               <option value="question">A general question</option>
-            </select></p>
-          <p id="availability-help">For fostering or volunteering, include the days and times that work for you.</p>
-          <p><label for="availability">Availability</label><br>
-            <input id="availability" name="availability" type="text" maxlength="200" aria-describedby="availability-help" placeholder="For example, Saturday mornings"></p>
-          <p><label for="experience">Experience with pets</label><br>
-            <textarea id="experience" name="experience" rows="3" cols="30" maxlength="1000" placeholder="New to pet care? You are welcome here."></textarea></p>
+            </select>
+            <span id="interest-type-error" class="field-error"></span></p>
+          <p id="availability-field" hidden><label for="availability">Availability</label><br>
+            <input id="availability" name="availability" type="text" maxlength="200" aria-describedby="availability-error" disabled placeholder="For example, Saturday mornings">
+            <span id="availability-error" class="field-error"></span></p>
+          <p><label for="experience">Experience with pets (optional)</label><br>
+            <textarea id="experience" name="experience" rows="3" cols="30" maxlength="1000" aria-describedby="experience-error"></textarea>
+            <span id="experience-error" class="field-error"></span></p>
           <p><label for="message-text">Your message (required)</label><br>
-            <textarea id="message-text" name="message" rows="4" cols="30" required maxlength="1500"></textarea></p>
+            <textarea id="message-text" name="message" rows="4" cols="30" required minlength="10" maxlength="1500" aria-describedby="message-text-error"></textarea>
+            <span id="message-text-error" class="field-error"></span></p>
         </fieldset>
-        <p><button type="submit" disabled>Send inquiry</button></p>
+        <p><button id="review-button" type="submit" disabled>Review inquiry</button></p>
         <p id="form-status" role="status" aria-live="polite" aria-atomic="true"></p>
       </form>
+      <section id="inquiry-review" class="inquiry-review" aria-labelledby="review-title" tabindex="-1" hidden>
+        <h3 id="review-title">Your inquiry details</h3>
+        <p>Use these details when you contact our team.</p>
+        <dl id="review-details"></dl>
+        <button id="edit-inquiry" class="secondary-button" type="button">Edit details</button>
+      </section>
     </section>
     <section class="contact-details" aria-labelledby="details-title">
       <h2 id="details-title">Connect with our team</h2>
@@ -72,7 +85,7 @@
         <dt>Visits</dt><dd>Animal introductions are arranged by appointment with the foster caregiver.</dd>
         <dt>Response time</dt><dd>We reply to inquiries within two business days.</dd>
       </dl>
-      <p>Prefer email or a phone call? Use the contact details below.</p>
+
     </section>
   </div></main>
   <footer class="site-footer">

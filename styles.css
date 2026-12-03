@@ -236,7 +236,7 @@ section {
   flex: 1;
   flex-direction: column;
   margin: 0;
-  padding: 32px;
+  padding: 24px;
   border: 1px solid #102c2a;
   border-radius: 24px;
   background-color: #ffffff;
@@ -327,12 +327,30 @@ input, select, textarea, button {
 
 input, select, textarea {
   width: 100%;
-  min-height: 48px;
-  padding: 12px;
+  min-height: 52px;
+  padding: 14px 16px;
   border: 1px solid #102c2a;
   border-radius: 8px;
   color: #102c2a;
   background-color: #ffffff;
+}
+
+/* Leave room for the dropdown arrow as well as the selected text. */
+select {
+  appearance: none;
+  padding-right: 48px;
+  background-image: url("assets/select-arrow.svg");
+  background-repeat: no-repeat;
+  background-position: right 18px center;
+  background-size: 12px;
+}
+
+.interest-form p {
+  max-width: none;
+}
+
+.page-intro p:last-child, .contact-details dl, .values dl {
+  margin-bottom: 0;
 }
 
 input::placeholder, textarea::placeholder {
@@ -368,6 +386,150 @@ button:disabled {
 
 .site-footer a:focus {
   outline-color: #1ed4a6;
+}
+
+/* Touchstone 4: interest selection, inline validation, and inquiry review. */
+[hidden] {
+  display: none;
+}
+
+.interest-picker, .inquiry-review {
+  padding: 24px;
+  border: 1px solid #102c2a;
+  border-radius: 24px;
+  background-color: #ffffff;
+}
+
+.interest-picker {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.picker-intro h2 {
+  font-size: 28px;
+}
+
+.picker-intro p {
+  margin-bottom: 16px;
+}
+
+.picker-content {
+  flex: 1;
+  min-width: 0;
+}
+
+
+
+
+
+.interest-picker select {
+  max-width: 100%;
+}
+
+
+
+.choice-status, .field-error, #form-status {
+  font-weight: bold;
+}
+
+.choice-status {
+  margin: 12px 0 20px;
+  font-size: 14px;
+}
+
+
+
+.field-error {
+  display: block;
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.field-error:empty {
+  display: none;
+}
+
+[aria-invalid="true"] {
+  border: 3px solid #102c2a;
+}
+
+button:enabled {
+  cursor: pointer;
+}
+
+button:enabled:hover {
+  color: #102c2a;
+  background-color: #1ed4a6;
+}
+
+.secondary-button {
+  color: #102c2a;
+  background-color: #ffffff;
+}
+
+.inquiry-review dt {
+  font-weight: bold;
+}
+
+.inquiry-review dd {
+  margin: 4px 0 16px;
+  overflow-wrap: break-word;
+}
+
+/* Adoption pairs a short process with one main pet spotlight. */
+.adoption-steps {
+  padding-left: 24px;
+  margin: 24px 0 32px;
+}
+
+.adoption-steps li {
+  padding-left: 8px;
+  margin-bottom: 20px;
+}
+
+.adoption-steps strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.adoption-program .pet-spotlight {
+  margin: 0;
+  background-color: #ffffff;
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.adoption-program .pet-spotlight img {
+  border-radius: 0;
+}
+
+.adoption-program figcaption {
+  padding: 20px;
+}
+
+.adoption-program figcaption strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.small-pet-note {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-top: 24px;
+}
+
+.small-pet-note img {
+  width: 80px;
+  flex-shrink: 0;
+  border-radius: 12px;
+}
+
+.small-pet-note p {
+  margin: 0;
+  font-size: 14px;
 }
 
 /* Larger screens: change the same Flexbox containers into rows. */
@@ -410,6 +572,10 @@ button:disabled {
     width: 36%;
   }
 
+  .interest-picker, .inquiry-review, .pathway-list li {
+    padding: 32px;
+  }
+
   .impact {
     padding: 48px;
   }
@@ -429,4 +595,14 @@ button:disabled {
   .footer-inner {
     align-items: center;
   }
+  .interest-picker {
+    flex-direction: row;
+    gap: 48px;
+  }
+
+  .picker-intro {
+    width: 30%;
+  }
+
 }
+
